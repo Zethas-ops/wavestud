@@ -1,0 +1,6 @@
+{
+  "name": "WAVES.STUD - Premium Event Platform",
+  "description": "The premium, culturally driven event portfolio, ticketing platform, merch e-commerce, and agency dashboard for WAVES.STUD in Cirebon, Indonesia.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
